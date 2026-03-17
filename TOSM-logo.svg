@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="4000" height="2000" viewBox="0 0 4000 2000">
+  <defs>
+    <style>
+      .cls-1 {
+        filter: url(#filter);
+      }
+
+      .cls-2, .cls-3 {
+        font-size: 433.333px;
+      }
+
+      .cls-2, .cls-5 {
+        fill: #eaeaea;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        font-family: Verdana;
+      }
+
+      .cls-3 {
+        fill: #eae9e9;
+      }
+
+      .cls-4 {
+        font-size: 200px;
+        filter: url(#filter-2);
+        fill: #16a44a;
+        text-transform: uppercase;
+      }
+
+      .cls-5 {
+        font-size: 150px;
+      }
+    </style>
+    <filter id="filter" filterUnits="userSpaceOnUse">
+      <feOffset result="offset" dy="11" in="SourceAlpha"/>
+      <feGaussianBlur result="blur" stdDeviation="5.385"/>
+      <feFlood result="flood" flood-color="#1b1f1c" flood-opacity="0.43"/>
+      <feComposite result="composite" operator="in" in2="blur"/>
+      <feBlend result="blend" in="SourceGraphic"/>
+    </filter>
+    <filter id="filter-2" x="529" y="1313" width="2642" height="292" filterUnits="userSpaceOnUse">
+      <feOffset result="offset" dy="11" in="SourceAlpha"/>
+      <feGaussianBlur result="blur" stdDeviation="5.385"/>
+      <feFlood result="flood" flood-color="#fff" flood-opacity="0.43"/>
+      <feComposite result="composite" operator="in" in2="blur"/>
+      <feBlend result="blend" in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g class="cls-1">
+    <image id="Rectangle_1" data-name="Rectangle 1" x="966" y="422" width="127" height="1156" xlink:href="data:img/png;base64,iVBORw0KGgoAAAANSUhEUgAAAH8AAASECAYAAABNp9DaAAAJuElEQVR4nO3RAQHAIBAAoXchDGVOe84gBxVY+55/SPq0d8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPkx8mP0x+mPww+WHyw+SHyQ+THyY/TH6Y/DD5YfLD5IfJD5MfJj9Mfpj8MPlh8sPkh8kPk181Mw8vMQsL0RCncAAAAABJRU5ErkJggg=="/>
+    <image id="Rectangle_2" data-name="Rectangle 2" x="723" y="583" width="613" height="98" xlink:href="data:img/png;base64,iVBORw0KGgoAAAANSUhEUgAAAmUAAABiCAYAAAARFaS2AAAB50lEQVR4nO3WMQGAQBDAsAMRiEInPnkZ1yGR0KnX873/AACw6pYfAGCfKQMACDBlAAABpgwAIMCUAQAEmDIAgABTBgAQYMoAAAJMGQBAgCkDAAgwZQAAAaYMACDAlAEABJgyAIAAUwYAEGDKAAACTBkAQIApAwAIMGUAAAGmDAAgwJQBAASYMgCAAFMGABBgygAAAkwZAECAKQMACDBlAAABpgwAIMCUAQAEmDIAgABTBgAQYMoAAAJMGQBAgCkDAAgwZQAAAaYMACDAlAEABJgyAIAAUwYAEGDKAAACTBkAQIApAwAIMGUAAAGmDAAgwJQBAASYMgCAAFMGABBgygAAAkwZAECAKQMACDBlAAABpgwAIMCUAQAEmDIAgABTBgAQYMoAAAJMGQBAgCkDAAgwZQAAAaYMACDAlAEABJgyAIAAUwYAEGDKAAACTBkAQIApAwAIMGUAAAGmDAAgwJQBAASYMgCAAFMGABBgygAAAkwZAECAKQMACDBlAAABpgwAIMCUAQAEmDIAgABTBgAQYMoAAAJMGQBAgCkDAAgwZQAAAaYMACDAlAEABJgyAIAAUwYAEGDKAAACTBkAQIApAwAIMGUAAAGmDAAgwJQBAASYMgCAAFMGABBgygAAAkwZAMC2mTm3uALHy+qLIAAAAABJRU5ErkJggg=="/>
+  </g>
+  <text id="O" class="cls-2" transform="translate(428.616 1219.746) scale(1.508)">O</text>
+  <text id="her_Side" data-name="her Side" class="cls-3" transform="translate(1093.628 1219.746) scale(1.508)">her Side</text>
+  <text id="Ministry" class="cls-4" transform="translate(538.696 1568.086) scale(1.508)">Ministry</text>
+  <text id="The" class="cls-5" transform="translate(376.373 1219.664) rotate(-90) scale(1.508)">The</text>
+</svg>
